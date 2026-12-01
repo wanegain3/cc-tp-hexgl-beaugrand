@@ -63,6 +63,7 @@ html, body {
   left: 0;
   z-index: 0;
   background: var(--brand-bg);
+  background: linear-gradient(160deg, var(--brand-bg) 0%, var(--brand-bgEnd, var(--brand-bg)) 100%);
   overflow: hidden;
   text-align: center;
   -moz-background-size: cover;

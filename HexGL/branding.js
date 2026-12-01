@@ -9,6 +9,7 @@
     logo: { src: 'css/acme-logo.png', alt: 'ACME Racing Challenge' },
     colors: {
       bg: '#08090D',
+      bgEnd: '#2A1470',
       accent: '#7628FF',
       accentDigital: '#315BFF',
       cyan: '#00C4E8',
